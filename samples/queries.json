@@ -1,0 +1,65 @@
+[
+  {
+    "run": 3,
+    "topic": "ph",
+    "file": "ph.mp4",
+    "query": "How does the pH scale work?",
+    "sha256": "505ad95ae256f04dd4a11525347e45fa515ab97a587d3510e39a3ddfa5df5eb2",
+    "elapsed_with_queue_s": 8.65,
+    "duration": 37.666667,
+    "av_drift_ms": 0,
+    "bytes": 915605,
+    "frames": [
+      188,
+      168,
+      212,
+      172,
+      164
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "What does pH measure?"
+  },
+  {
+    "run": 3,
+    "topic": "covalent",
+    "file": "covalent.mp4",
+    "query": "Why do atoms form covalent bonds?",
+    "sha256": "ef18b04de5b330d56455e7068de10b017d5d16459dccf005ca485079e6301a8f",
+    "elapsed_with_queue_s": 17.77,
+    "duration": 37.333333,
+    "av_drift_ms": 0,
+    "bytes": 957949,
+    "frames": [
+      188,
+      176,
+      160,
+      176,
+      196
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "Why do two atoms stick together?"
+  },
+  {
+    "run": 3,
+    "topic": "bonding",
+    "file": "bonding.mp4",
+    "query": "What is the difference between ionic and covalent bonding?",
+    "sha256": "4d43a821d1fcc3a22e4b856048dd01e6b6734b1d38aa76301d14e706b933225b",
+    "elapsed_with_queue_s": 28.07,
+    "duration": 42.166667,
+    "av_drift_ms": 0,
+    "bytes": 1052994,
+    "frames": [
+      192,
+      208,
+      212,
+      188,
+      212
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "Transfer or sharing?"
+  }
+]

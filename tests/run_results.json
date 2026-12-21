@@ -1,0 +1,191 @@
+[
+  {
+    "run": 1,
+    "topic": "ph",
+    "file": "ph.mp4",
+    "query": "How does the pH scale work?",
+    "sha256": "b49e855d14b887d488cf5f52e2fb0f2fbedfd3c14d69638553ac58c5a8ef2513",
+    "elapsed_with_queue_s": 10.52,
+    "duration": 37.833333,
+    "av_drift_ms": 0,
+    "bytes": 917843,
+    "frames": [
+      192,
+      168,
+      212,
+      172,
+      164
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "What does pH measure?"
+  },
+  {
+    "run": 1,
+    "topic": "covalent",
+    "file": "covalent.mp4",
+    "query": "Why do atoms form covalent bonds?",
+    "sha256": "6bcf72a1bbd3cb96a1772952378729c4ee5e3933885097549b8a446a208d4a7c",
+    "elapsed_with_queue_s": 18.39,
+    "duration": 36.833333,
+    "av_drift_ms": 0,
+    "bytes": 964629,
+    "frames": [
+      184,
+      184,
+      156,
+      168,
+      192
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "Why do two atoms stick together?"
+  },
+  {
+    "run": 1,
+    "topic": "bonding",
+    "file": "bonding.mp4",
+    "query": "What is the difference between ionic and covalent bonding?",
+    "sha256": "94c7dc34c9dff98f5aa5b373f4ca8368ec94010ccb1706da018cd7b62091a926",
+    "elapsed_with_queue_s": 28.1,
+    "duration": 41.166667,
+    "av_drift_ms": 0,
+    "bytes": 1033877,
+    "frames": [
+      184,
+      204,
+      212,
+      180,
+      208
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "Transfer or sharing?"
+  },
+  {
+    "run": 2,
+    "topic": "ph",
+    "file": "ph.mp4",
+    "query": "How does the pH scale work?",
+    "sha256": "8b23f68a9bef21faa69b099457062eee573b6a95d1ffcf549fa59426502533f5",
+    "elapsed_with_queue_s": 9.23,
+    "duration": 37.666667,
+    "av_drift_ms": 0,
+    "bytes": 912532,
+    "frames": [
+      188,
+      164,
+      212,
+      176,
+      164
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "What does pH measure?"
+  },
+  {
+    "run": 2,
+    "topic": "covalent",
+    "file": "covalent.mp4",
+    "query": "Why do atoms form covalent bonds?",
+    "sha256": "e91e3066a1e68f1c9517acf1f74d8888089aa136ded61ed85ba689e30a4d6b56",
+    "elapsed_with_queue_s": 17.19,
+    "duration": 37.333333,
+    "av_drift_ms": 0,
+    "bytes": 963797,
+    "frames": [
+      192,
+      172,
+      160,
+      172,
+      200
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "Why do two atoms stick together?"
+  },
+  {
+    "run": 2,
+    "topic": "bonding",
+    "file": "bonding.mp4",
+    "query": "What is the difference between ionic and covalent bonding?",
+    "sha256": "7c481c5f27eb23f1809a2dcba8aba41216b192fca798f0efd4be3e9680ffa0d2",
+    "elapsed_with_queue_s": 25.66,
+    "duration": 41.666667,
+    "av_drift_ms": 0,
+    "bytes": 1043584,
+    "frames": [
+      188,
+      204,
+      216,
+      180,
+      212
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "Transfer or sharing?"
+  },
+  {
+    "run": 3,
+    "topic": "ph",
+    "file": "ph.mp4",
+    "query": "How does the pH scale work?",
+    "sha256": "505ad95ae256f04dd4a11525347e45fa515ab97a587d3510e39a3ddfa5df5eb2",
+    "elapsed_with_queue_s": 8.65,
+    "duration": 37.666667,
+    "av_drift_ms": 0,
+    "bytes": 915605,
+    "frames": [
+      188,
+      168,
+      212,
+      172,
+      164
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "What does pH measure?"
+  },
+  {
+    "run": 3,
+    "topic": "covalent",
+    "file": "covalent.mp4",
+    "query": "Why do atoms form covalent bonds?",
+    "sha256": "ef18b04de5b330d56455e7068de10b017d5d16459dccf005ca485079e6301a8f",
+    "elapsed_with_queue_s": 17.77,
+    "duration": 37.333333,
+    "av_drift_ms": 0,
+    "bytes": 957949,
+    "frames": [
+      188,
+      176,
+      160,
+      176,
+      196
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "Why do two atoms stick together?"
+  },
+  {
+    "run": 3,
+    "topic": "bonding",
+    "file": "bonding.mp4",
+    "query": "What is the difference between ionic and covalent bonding?",
+    "sha256": "4d43a821d1fcc3a22e4b856048dd01e6b6734b1d38aa76301d14e706b933225b",
+    "elapsed_with_queue_s": 28.07,
+    "duration": 42.166667,
+    "av_drift_ms": 0,
+    "bytes": 1052994,
+    "frames": [
+      192,
+      208,
+      212,
+      188,
+      212
+    ],
+    "provider": "piper",
+    "warnings": [],
+    "opening": "Transfer or sharing?"
+  }
+]
